@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hair Partner</title>
+<meta name="description" content="Naturalne włosy do przedłużania dla salonów i stylistek. Start za 0 zł: płacisz dopiero, gdy znajdziesz klientkę.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hair Partner: Twój partner w biznesie">
+<meta property="og:description" content="Naturalne włosy do przedłużania dla salonów i stylistek. Start za 0 zł: płacisz dopiero, gdy znajdziesz klientkę.">
+<meta property="og:image" content="https://hairpartner.pl/img/podglad.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pl_PL">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fffafa;--pink:#f8e4e6;--ink:#3d2a2d;--mute:#7a6265;--rose:#c27f87;--rose2:#a9636c;--rose3:#e2adb3;--line:#f0d7da}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font:500 17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto}
+.band{position:relative;padding:clamp(56px,8vw,112px) max(6vw,20px);border-top:1px solid var(--line)}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,58px)}
+h3{font-size:27px}
+em{font-style:italic;background:linear-gradient(100deg,#c98a92,var(--rose2) 55%,#b8707a);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+.eyebrow{display:flex;align-items:center;gap:16px;margin-bottom:24px;font-size:14px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--rose)}
+.eyebrow::before{content:"";width:46px;height:2px;background:var(--rose);flex:none}
+.mute{color:var(--mute)}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:5;padding:8px max(6vw,20px);background:rgba(255,250,250,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line);transition:background .3s,box-shadow .3s}
+nav.ontop{background:transparent;backdrop-filter:none;box-shadow:none}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+nav img{height:44px;width:auto;display:block;transition:opacity .3s}
+nav.ontop img{opacity:0;pointer-events:none}
+.facts{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.facts li{padding:10px 18px;border:1px solid var(--rose3);border-radius:999px;color:var(--ink);font-weight:600;font-size:15px}
+.links{display:flex;gap:28px;font-size:15px}
+.links a{color:var(--mute);padding:4px 0}
+.links a:hover{color:var(--rose2)}
+
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font-weight:700;font-size:16px;border:1px solid var(--rose);transition:filter .15s,background .15s}
+.btn svg{width:22px;height:22px;flex:none}
+.btn.fill{background:linear-gradient(100deg,#f3c6cb,#f9dadd 55%,#efbcc2);color:#3d2a2d;border-color:transparent}
+.btn.fill:hover{filter:brightness(1.08)}
+.btn.line:hover{background:rgba(194,127,135,.1)}
+a:focus-visible{outline:3px solid var(--rose2);outline-offset:3px}
+
+/* faliste linie jak na slajdach */
+.waves{position:absolute;pointer-events:none;fill:none;stroke:#e9bfc4}
+.waves.side{top:0;right:0;height:100%;width:230px;opacity:.75}
+.waves.flat{left:0;bottom:0;width:100%;height:150px;opacity:.5}
+
+.hero{overflow:hidden;border-top:0;background:linear-gradient(180deg,var(--pink),var(--bg));display:grid;align-content:start;padding-top:clamp(60px,8vh,80px);padding-bottom:clamp(40px,6vh,72px)}
+.zero,#dla-kogo{background:var(--pink)}
+#dla-kogo .card{border-color:#f3d3d7}
+footer{background:var(--pink)}
+.hero .wrap{position:relative;display:grid;justify-items:center;text-align:center;gap:clamp(10px,2vh,24px)}
+.hero .btns{justify-content:center}
+.hero .lead{margin:18px auto 26px;max-width:56em}
+.hero h1{font-size:clamp(42px,min(6vw,9vh),84px);line-height:1.02}
+.lead{margin:28px 0 34px;font-size:20px;max-width:30em}
+.shine{position:relative;display:block;width:min(100%,460px,calc(34svh * 1.79))}
+.shine .logo{display:block;width:100%}
+.shine::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(255,244,240,.95) 50%,transparent 60%) 0 0/300% 100% no-repeat;-webkit-mask:url(img/logo-roz.png) center/100% 100% no-repeat;mask:url(img/logo-roz.png) center/100% 100% no-repeat;animation:sweep 5s ease-in-out infinite}
+@keyframes sweep{0%{background-position:100% 0}45%,100%{background-position:0 0}}
+@media(prefers-reduced-motion:reduce){.shine::after{animation:none;opacity:0}}
+.soon{margin-top:22px;font-size:15px;color:var(--mute)}
+.soon b{color:var(--rose2)}
+
+.steps{margin-top:44px;list-style:none;counter-reset:s}
+.steps li{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;padding:30px 0;border-top:1px solid var(--line);counter-increment:s}
+.steps li::before{content:counter(s);font:44px/1 "DM Serif Display",serif;color:var(--rose)}
+.steps h3{margin-bottom:6px}
+
+.cat{list-style:none;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:40px}
+.cat button{display:block;width:100%;aspect-ratio:1;border:0;padding:0;border-radius:18px;overflow:hidden;background:#fff;cursor:zoom-in;position:relative}
+.cat button img{width:100%;height:100%;object-fit:cover;display:block}
+.cat button img+img,.cat button[aria-pressed="true"] img:first-child{display:none}
+.cat button[aria-pressed="true"] img+img{display:block;object-fit:contain}
+.cat button:focus-visible{outline:3px solid var(--rose2);outline-offset:3px}
+.lens{position:absolute;left:0;top:0;width:130px;height:130px;border-radius:50%;border:3px solid var(--rose2);box-shadow:0 12px 30px rgba(120,60,70,.25);background-color:#fff;background-repeat:no-repeat;pointer-events:none;opacity:0;transform:translate(-50%,-50%);transition:opacity .15s}
+.cat button.zoom .lens{opacity:1}
+.hint{margin-top:14px;font-size:14px;color:var(--mute)}
+@media(max-width:700px){.cat{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:8px}.cat li{flex:0 0 42%;scroll-snap-align:start}}
+@media(hover:none){.lens{display:none}.cat button{cursor:pointer}}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,88px);align-items:center}
+.sum{font-family:"DM Serif Display",Georgia,serif;font-size:clamp(30px,4vw,48px);line-height:1.5}
+.sum div:nth-child(2){color:var(--mute);border-bottom:1px solid var(--rose);padding-bottom:12px}
+.sum div:nth-child(3){padding-top:12px;font-size:1.2em}
+
+.zero .big{font:clamp(130px,22vw,290px)/.95 "DM Serif Display",serif;background:linear-gradient(110deg,#d08f97,var(--rose2) 60%,#c27f87);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.zero h2{font-size:clamp(30px,4vw,46px);margin-top:12px}
+.rows{list-style:none;font-size:20px}
+.rows li{padding:20px 0;border-bottom:1px solid var(--line)}
+.rows li:last-child b{color:var(--rose)}
+
+.card{border:1px solid var(--line);border-radius:24px;padding:34px 30px;background:#fff;box-shadow:0 1px 0 var(--line)}
+.card h3{margin-bottom:14px}
+.card ul{margin-top:18px;padding-left:20px}
+.card li{margin:6px 0}
+li::marker{color:var(--rose)}
+.feat{list-style:none}
+.feat li{padding:18px 0;border-bottom:1px solid var(--line)}
+.feat b{display:block;font:22px "DM Serif Display",serif;color:var(--rose2)}
+.feat span{color:var(--mute);font-size:16px}
+
+.end{text-align:center}
+.end h2{font-size:clamp(40px,6vw,76px);max-width:13em;margin:0 auto}
+.end .eyebrow{justify-content:center}
+.end p.mute{font-size:19px;margin:22px auto 32px;max-width:32em}
+.end .btns{justify-content:center}
+.phone{margin-top:26px;font-size:15px;color:var(--mute);overflow-wrap:anywhere}
+
+footer{border-top:1px solid var(--line);padding:40px max(6vw,20px);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px}
+footer img{width:200px}
+
+@media(max-width:860px){
+.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}
+.shine{width:min(100%,400px)}
+.links{display:none}
+.waves.side{width:110px;opacity:.4}
+.steps li{grid-template-columns:50px minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a href="#top"><img src="img/logo-roz.png" alt="Hair Partner"></a>
+  <div class="links">
+    <a href="#jak">Jak to działa</a>
+    <a href="#katalog">Zapowiedź</a>
+    <a href="#zarobek">Ile zarabiasz</a>
+    <a href="#kontakt">Kontakt</a>
+  </div>
+</div></nav>
+
+<header class="band hero" id="top">
+  <svg class="waves side" viewBox="0 0 200 800" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M90 0C40 150 190 250 100 400S10 620 140 800"/><path d="M120 0C70 160 210 260 125 400S40 630 165 800"/><path d="M150 0C110 160 220 270 150 400S80 640 190 800"/><path d="M180 0C150 170 230 270 178 400S125 650 215 800"/>
+  </svg>
+  <div class="wrap">
+    <span class="shine"><img class="logo" src="img/logo-roz.png" alt="Logo Hair Partner, hair extensions"></span>
+    <div>
+      <h1>Twój partner <em>w biznesie.</em></h1>
+      <p class="lead">Ty masz klientki, my mamy włosy.<br>Dostarczamy naturalne włosy najwyższej jakości i gotowe zdjęcia, które od razu pokazujesz swoim klientkom.</p>
+      <div class="btns">
+        <a class="btn fill" href="https://wa.me/48732883573" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg> Dołącz bez opłat</a>
+        <a class="btn line" href="https://www.instagram.com/hairpartner.pl/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg> Zobacz Instagram</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band zero">
+  <svg class="waves flat" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 90C250 30 520 150 800 90S1080 20 1200 55"/><path d="M0 115C260 60 530 170 810 112S1090 50 1200 85"/>
+  </svg>
+  <div class="wrap two">
+    <div>
+      <div class="big">0 zł</div>
+      <h2>tyle kosztuje Cię start <em>w sprzedaży włosów.</em></h2>
+    </div>
+    <ul class="rows">
+      <li>Bez towaru na zapas.</li>
+      <li>Bez opłat za dołączenie.</li>
+      <li>Bez abonamentu.</li>
+      <li>Cenę hurtową płacisz, <b>gdy masz klientkę.</b></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="jak"><div class="wrap">
+  <p class="eyebrow">Jak to działa</p>
+  <h2>Trzy proste kroki. <em>Bez magazynu.</em></h2>
+  <ol class="steps">
+    <li><div><h3>Wybierasz</h3><p class="mute">Wybierasz kolor, długość i gramaturę z katalogu, który dostaniesz od nas po kontakcie.</p></div></li>
+    <li><div><h3>Wystawiasz</h3><p class="mute">Wrzucasz gotowe zdjęcia na swój Instagram lub Facebook, z własną marżą.</p></div></li>
+    <li><div><h3>Zamawiasz</h3><p class="mute">Klientka kupuje, Ty zamawiasz. Wysyłkę bierzemy na siebie.</p></div></li>
+  </ol>
+</div></section>
+
+<section class="band" id="katalog"><div class="wrap">
+  <p class="eyebrow">Zapowiedź</p>
+  <h2>Tak mogą wyglądać <em>Twoje włosy w ofercie.</em></h2>
+  <ul class="facts"><li>Włosy naturalne</li><li>Najwyższa jakość</li><li>Nigdy niefarbowane</li><li>Długości 50–100 cm</li></ul>
+  <p class="mute" style="margin-top:18px">Poniżej przykładowe zdjęcia. Pełny katalog z kolorami, długościami, gramaturą i cenami wyślemy Ci po kontakcie.</p>
+  <ul class="cat">
+    <li><button type="button" aria-pressed="false" aria-label="Przykładowe włosy: pokaż drugie ujęcie"><img src="img/wlosy-02a.jpg" alt="Przykładowe włosy, cała długość" width="700" height="700" loading="lazy"><img src="img/wlosy-02b.jpg" alt="Przykładowe włosy z bliska" width="700" height="700" loading="lazy"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Przykładowe włosy: pokaż drugie ujęcie"><img src="img/wlosy-06a.jpg" alt="Przykładowe włosy, cała długość" width="700" height="700" loading="lazy"><img src="img/wlosy-06b.jpg" alt="Przykładowe włosy z bliska" width="700" height="700" loading="lazy"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Przykładowe włosy: pokaż drugie ujęcie"><img src="img/wlosy-01a.jpg" alt="Przykładowe włosy, cała długość" width="700" height="700" loading="lazy"><img src="img/wlosy-01b.jpg" alt="Przykładowe włosy z bliska" width="700" height="700" loading="lazy"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Przykładowe włosy: pokaż drugie ujęcie"><img src="img/wlosy-03a.jpg" alt="Przykładowe włosy, cała długość" width="700" height="700" loading="lazy"><img src="img/wlosy-03b.jpg" alt="Przykładowe włosy z bliska" width="700" height="700" loading="lazy"></button></li>
+    <li><button type="button" aria-pressed="false" aria-label="Przykładowe włosy: pokaż drugie ujęcie"><img src="img/wlosy-10a.jpg" alt="Przykładowe włosy, cała długość" width="700" height="700" loading="lazy"><img src="img/wlosy-10b.jpg" alt="Przykładowe włosy z bliska" width="700" height="700" loading="lazy"></button></li>
+  </ul>
+  <p class="hint">Najedź myszką na zdjęcie, żeby obejrzeć włosy z bliska. Kliknij, żeby zobaczyć drugie ujęcie.</p>
+  <p class="mute" style="margin-top:32px">Chcesz zobaczyć cały katalog? <a href="https://wa.me/48732883573?text=Cze%C5%9B%C4%87%2C%20chc%C4%99%20zobaczy%C4%87%20katalog%20Hair%20Partner" target="_blank" rel="noopener" style="color:var(--rose2);font-weight:700;text-decoration:underline;text-underline-offset:4px">Napisz na WhatsApp</a></p>
+</div></section>
+
+<section class="band" id="zarobek"><div class="wrap two">
+  <div>
+    <p class="eyebrow">Ile zarabiasz?</p>
+    <h2>Ty ustalasz cenę. <em>Różnica jest Twoja.</em></h2>
+    <p class="mute" style="margin-top:24px">Sama decydujesz, za ile sprzedajesz włosy klientce. Twój zarobek to różnica między Twoją ceną a ceną hurtową.</p>
+  </div>
+  <div class="sum">
+    <div>Cena dla klientki</div>
+    <div>− cena hurtowa</div>
+    <div><em>= Twój zarobek</em></div>
+  </div>
+</div></section>
+
+<section class="band" id="dla-kogo"><div class="wrap">
+  <p class="eyebrow">Dla kogo</p>
+  <h2 style="margin-bottom:40px">Dla profesjonalistek, <em>nie dla magazynu.</em></h2>
+  <div class="two" style="gap:20px;align-items:stretch">
+    <div class="card"><h3>Salony fryzjerskie</h3><p class="mute">Dodaj włosy do oferty salonu bez zamrażania pieniędzy.</p>
+      <ul><li>Nowa usługa i dodatkowy zarobek</li><li>Gotowe zdjęcia dla klientek</li><li>Długości od 50 do 100 cm</li></ul></div>
+    <div class="card"><h3>Stylistki przedłużania</h3><p class="mute">Pokazuj klientkom włosy i zamawiaj dopiero, gdy się zdecydują.</p>
+      <ul><li>Zamawiasz pod konkretną klientkę</li><li>Wybór koloru, długości i gramatury</li><li>Naturalne, nigdy niefarbowane włosy</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band end" id="kontakt"><div class="wrap">
+  <p class="eyebrow">Rusza współpraca</p>
+  <h2>Szukamy pierwszych salonów. <em>Dołącz bez opłat.</em></h2>
+  <p class="mute">Napisz do nas. Wyślemy Ci katalog i opowiemy o szczegółach współpracy.</p>
+  <div class="btns">
+    <a class="btn fill" href="https://wa.me/48732883573" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg> Napisz na WhatsApp</a>
+    <a class="btn line" href="https://www.instagram.com/hairpartner.pl/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg> Obserwuj na Instagramie</a>
+  </div>
+  <p class="phone">WhatsApp: +48 732 883 573 · Instagram: @hairpartner.pl</p>
+</div></section>
+
+<script>
+document.querySelectorAll('.cat button').forEach(b=>b.addEventListener('click',()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')));
+{const n=document.querySelector('nav'),h=document.querySelector('.hero .logo');if(n&&h&&'IntersectionObserver'in window){const io=new IntersectionObserver(e=>n.classList.toggle('ontop',e[0].isIntersecting));io.observe(h)}}
+{const Z=2.6;document.querySelectorAll('.cat button').forEach(b=>{const L=document.createElement('span');L.className='lens';b.appendChild(L);
+const move=e=>{if(e.pointerType!=='mouse')return;const img=[...b.querySelectorAll('img')].find(i=>i.offsetParent!==null);if(!img)return;const R=b.getBoundingClientRect(),x=e.clientX-R.left,y=e.clientY-R.top,w=L.offsetWidth/2;
+L.style.left=x+'px';L.style.top=y+'px';L.style.backgroundImage='url("'+(img.currentSrc||img.src)+'")';L.style.backgroundSize=(R.width*Z)+'px '+(R.height*Z)+'px';L.style.backgroundPosition=(w-x*Z)+'px '+(w-y*Z)+'px';b.classList.add('zoom')};
+b.addEventListener('pointermove',move);b.addEventListener('pointerenter',move);b.addEventListener('pointerleave',()=>b.classList.remove('zoom'));b.addEventListener('click',e=>{setTimeout(()=>move(e),0)})})}
+</script>
+</body>
+</html>
